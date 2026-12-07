@@ -42,7 +42,9 @@
       <!-- Desktop links -->
       <div class="nav__links" id="nav-links">
         {{ range .Site.Menus.main }}
+        {{ if not .Params.desktopHidden }}
         <a href="{{ .URL }}" class="{{ if .Params.cta }}nav__cta{{ else }}nav__link{{ end }}"{{ if and (not .Params.cta) (hasPrefix .URL "/#") }} data-section="{{ .URL | replaceRE ".*#" "" }}"{{ end }}{{ if .Params.auth }} data-jcc-auth="true" style="display:none"{{ end }}>{{ .Name }}</a>
+        {{ end }}
         {{ end }}
         <!-- Protected member links (shown when logged in) -->
         <a href="/nextcloud/" class="nav__link nav__protected" data-jcc-auth="true">Nextcloud</a>
