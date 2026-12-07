@@ -1,0 +1,33 @@
+{{ define "main" }}
+{{- /* Lien public Nextcloud (lecture seule) du dossier d'équipe « Documents adhérents ».
+       Il se crée une fois depuis Nextcloud par un membre du comité, puis se renseigne
+       dans hugo.toml : [params] documentsAdherentsUrl. Voir jccr-infra/README.md. */ -}}
+{{- $url := site.Params.documentsAdherentsUrl | default "" -}}
+<section class="page-hero">
+  <div class="container">
+    <a href="{{ "/index.html" | relURL }}" class="page-hero__back">← Retour à l'accueil</a>
+    <h1>{{ .Title }}</h1>
+  </div>
+</section>
+<section class="page-content">
+  <div class="container">
+    <article class="prose docs-page">
+      {{ .Content }}
+
+      {{ if $url }}
+      <div class="docs-cta">
+        <a href="{{ $url }}" class="btn btn--primary docs-cta__btn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></svg>
+          Consulter les documents
+        </a>
+        <p class="docs-cta__hint">S'ouvre dans un nouvel onglet. Si un mot de passe vous est demandé, il figure dans le dernier e-mail d'information du club.</p>
+      </div>
+      {{ else }}
+      <p class="evt-notice" role="status">Les documents seront bientôt disponibles ici.</p>
+      {{ end }}
+
+      <p class="docs-page__contact">Un document manque ou n'est plus à jour ? Écrivez-nous via la <a href="{{ "contact/" | relURL }}">page Contact</a>.</p>
+    </article>
+  </div>
+</section>
+{{ end }}

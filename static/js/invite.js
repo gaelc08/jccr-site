@@ -20,6 +20,9 @@
   var gestionSel = document.getElementById('jccInviteGestion');
   var nextcloudSel = document.getElementById('jccInviteNextcloud');
   var wordpressSel = document.getElementById('jccInviteWordpress');
+  // Case « Comité » (bureau élu) : rôle Keycloak 'comite' → groupe Nextcloud.
+  // Absente d'une ancienne version de la page en cache : on la traite comme décochée.
+  var comiteChk = document.getElementById('jccInviteComite') || { checked: false };
   var feedback = document.getElementById('jccInviteFeedback');
   var submitBtn = document.getElementById('jccInviteSubmit');
   var cancelBtn = document.getElementById('jccInviteCancel');
@@ -65,6 +68,7 @@
     gestionSel.value = '';
     nextcloudSel.value = '';
     wordpressSel.value = '';
+    comiteChk.checked = false;
     clearFeedback();
     setBusy(false);
     modal.classList.add('is-open');
@@ -86,7 +90,7 @@
     }
 
     // L'API refuse une invitation sans accès : on le dit avant l'aller-retour.
-    if (!gestionSel.value && !nextcloudSel.value && !wordpressSel.value) {
+    if (!gestionSel.value && !nextcloudSel.value && !wordpressSel.value && !comiteChk.checked) {
       showFeedback('Sélectionnez au moins un accès à accorder.', 'error');
       gestionSel.focus();
       return;
@@ -104,6 +108,7 @@
     if (gestionSel.value) payload.gestion = gestionSel.value;
     if (nextcloudSel.value) payload.nextcloud = nextcloudSel.value;
     if (wordpressSel.value) payload.wordpress = wordpressSel.value;
+    if (comiteChk.checked) payload.comite = true;
 
     setBusy(true);
     clearFeedback();
@@ -134,6 +139,7 @@
         gestionSel.value = '';
         nextcloudSel.value = '';
         wordpressSel.value = '';
+        comiteChk.checked = false;
       })
       .catch(function (err) {
         setBusy(false);
