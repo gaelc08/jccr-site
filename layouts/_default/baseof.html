@@ -47,7 +47,6 @@
         <!-- Protected member links (shown when logged in) -->
         <a href="/nextcloud/" class="nav__link nav__protected" data-jcc-auth="true">Nextcloud</a>
         <a href="/gestion/" class="nav__link nav__protected" data-jcc-auth="true">Gestion</a>
-        <a href="{{ if hasPrefix .Site.BaseURL "https://test." }}https://test.judo-cattenom.fr/wp-login.php?force_redirect=1{{ else }}https://judo-cattenom.fr/wp-login.php?force_redirect=1{{ end }}" class="nav__link nav__protected" data-jcc-auth="true">WP Admin</a>
         <!-- Login / Logout buttons -->
         <span data-jcc-auth="false"><button onclick="JCC_AUTH.login('{{ "/espace-membre/" | absURL }}')" class="nav__auth-btn">Connexion SSO</button></span>
         <span data-jcc-auth="true" style="display:none">
@@ -90,7 +89,6 @@
       <!-- Protected drawer links -->
       <a href="/nextcloud/" class="drawer__link nav__protected" data-jcc-auth="true">Nextcloud</a>
       <a href="/gestion/" class="drawer__link nav__protected" data-jcc-auth="true">Gestion</a>
-      <a href="{{ if hasPrefix .Site.BaseURL "https://test." }}https://test.judo-cattenom.fr/wp-login.php?force_redirect=1{{ else }}https://judo-cattenom.fr/wp-login.php?force_redirect=1{{ end }}" class="drawer__link nav__protected" data-jcc-auth="true">WP Admin</a>
       <!-- Logout button in drawer -->
       <a href="#" onclick="JCC_AUTH.logout();return false" class="drawer__link nav__protected" data-jcc-auth="true" style="color:var(--text-dim);font-size:0.82rem">Se déconnecter</a>
     </nav>
