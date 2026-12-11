@@ -9,7 +9,7 @@ En devenant partenaire, vous soutenez un club local, ouvert à tous, qui fait gr
 
 ## Ce que votre soutien finance
 
-- Du matériel : tatamis, kimonos de prêt, équipements
+- Du matériel : kimonos de prêt, équipements pédagogiques
 - Les déplacements et l'inscription des jeunes en compétition
 - L'accès au judo pour tous, quels que soient les moyens des familles
 - La vie du club : stages, fête du club, remise des ceintures
