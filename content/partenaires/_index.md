@@ -33,7 +33,7 @@ Une prestation de communication sur devis, facturée par le club, avec une visib
 
 - Charge déductible du résultat de l'entreprise
 - Logo en grand sur le roll-up, au dojo pendant les entraînements
-- Logo sur les tenues des compétiteurs
+- Logo sur les textiles du club : t-shirts, vestes, hoodies
 - Séance découverte de taïso pour vos salariés, photo officielle avec les jeunes du club
 
 ## Nos formules de mécénat
