@@ -42,7 +42,7 @@ Une prestation de communication sur devis, facturée par le club, avec une visib
 | --- | --- | --- | --- |
 | **Ceinture verte** | 250 € | 100 € | Nom sur cette page, attestation « Partenaire du JCCR » |
 | **Ceinture marron** | 500 € | 200 € | Logo sur cette page, attestation, invitation à la remise des ceintures |
-| **Ceinture noire** | 1 000 € | 400 € | Logo en tête de cette page, attestation, invitation aux temps forts de la saison |
+| **Ceinture noire** | 1 000 € | 400 € | Logo en tête de cette page, attestation, invitation à la remise des ceintures et à l'assemblée générale |
 
 Les remerciements restent symboliques, dans la limite admise pour le mécénat. Pour plus de visibilité, demandez-nous un devis de sponsoring.
 
