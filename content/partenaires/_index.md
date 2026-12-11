@@ -23,7 +23,7 @@ Un don en argent, en matériel ou en compétences, pour soutenir l'action du clu
 - Reçu fiscal (Cerfa n° 16216)
 - Réduction d'impôt de 60 % du don (impôt sur le revenu ou sur les sociétés, entreprises au régime réel)
 - Plafond : 20 000 € ou 5 ‰ du chiffre d'affaires HT ; excédent reportable sur 5 ans
-- Remerciements symboliques : nom ou logo sur notre panneau partenaires et notre site
+- Remerciements symboliques : nom ou logo sur notre site, attestation de partenaire
 
 **Exemple :** un don de 1 000 € ouvre droit à 600 € de réduction d'impôt. Il vous coûte réellement 400 €.
 
@@ -40,9 +40,9 @@ Une prestation de communication sur devis, facturée par le club, avec une visib
 
 | Formule | Don | Coût réel après réduction | Remerciements |
 | --- | --- | --- | --- |
-| **Ceinture verte** | 250 € | 100 € | Nom sur le panneau partenaires du dojo et sur cette page, attestation « Partenaire du JCCR » |
-| **Ceinture marron** | 500 € | 200 € | Logo sur le panneau partenaires et cette page, invitation à la remise des ceintures |
-| **Ceinture noire** | 1 000 € | 400 € | Logo en grand sur le panneau et cette page, invitation à la fête du club, attestation |
+| **Ceinture verte** | 250 € | 100 € | Nom sur cette page, attestation « Partenaire du JCCR » |
+| **Ceinture marron** | 500 € | 200 € | Logo sur cette page, attestation, invitation à la remise des ceintures |
+| **Ceinture noire** | 1 000 € | 400 € | Logo en tête de cette page, attestation, invitation à la fête du club |
 
 Les remerciements restent symboliques, dans la limite admise pour le mécénat. Pour plus de visibilité, demandez-nous un devis de sponsoring.
 
