@@ -12,7 +12,7 @@ En devenant partenaire, vous soutenez un club local, ouvert à tous, qui fait gr
 - Du matériel : kimonos de prêt, équipements pédagogiques
 - Les déplacements et l'inscription des jeunes en compétition
 - L'accès au judo pour tous, quels que soient les moyens des familles
-- La vie du club : stages, fête du club, remise des ceintures
+- La vie du club : stages, remise des ceintures, moments conviviaux
 
 ## Deux façons de nous soutenir
 
@@ -42,7 +42,7 @@ Une prestation de communication sur devis, facturée par le club, avec une visib
 | --- | --- | --- | --- |
 | **Ceinture verte** | 250 € | 100 € | Nom sur cette page, attestation « Partenaire du JCCR » |
 | **Ceinture marron** | 500 € | 200 € | Logo sur cette page, attestation, invitation à la remise des ceintures |
-| **Ceinture noire** | 1 000 € | 400 € | Logo en tête de cette page, attestation, invitation à la fête du club |
+| **Ceinture noire** | 1 000 € | 400 € | Logo en tête de cette page, attestation, invitation aux temps forts de la saison |
 
 Les remerciements restent symboliques, dans la limite admise pour le mécénat. Pour plus de visibilité, demandez-nous un devis de sponsoring.
 
