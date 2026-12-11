@@ -23,28 +23,28 @@ Un don en argent, en matériel ou en compétences, pour soutenir l'action du clu
 - Reçu fiscal (Cerfa n° 16216)
 - Réduction d'impôt de 60 % du don (impôt sur le revenu ou sur les sociétés, entreprises au régime réel)
 - Plafond : 20 000 € ou 5 ‰ du chiffre d'affaires HT ; excédent reportable sur 5 ans
-- Contreparties limitées (environ 25 % du don au maximum)
+- Remerciements symboliques : nom ou logo sur notre panneau partenaires, le roll-up et notre site
 
 **Exemple :** un don de 1 000 € ouvre droit à 600 € de réduction d'impôt. Il vous coûte réellement 400 €.
 
 ### Le sponsoring : vous cherchez de la visibilité
 
-Une prestation de communication facturée par le club, avec une visibilité proportionnée.
+Une prestation de communication sur devis, facturée par le club, avec une visibilité proportionnée.
 
-- Facture du club
 - Charge déductible du résultat de l'entreprise
-- Logo sur le roll-up partenaires, au dojo pendant les entraînements
-- Mise en avant sur notre site
+- Logo en grand sur le roll-up, au dojo pendant les entraînements
+- Logo sur les tenues des compétiteurs
+- Séance découverte de taïso pour vos salariés, photo officielle avec les jeunes du club
 
-## Nos formules partenaires
+## Nos formules de mécénat
 
-| Formule | Montant | Contreparties |
-| --- | --- | --- |
-| **Ceinture verte** | 250 € | Nom sur le panneau partenaires du dojo et sur cette page, attestation « Partenaire du JCCR » |
-| **Ceinture marron** | 500 € | Logo sur le roll-up et sur cette page, invitation à la remise des ceintures ou à la fête du club, mention dans le mail aux familles |
-| **Ceinture noire** | 1 000 € | Les mêmes, avec le logo en grand, une séance découverte de taïso pour vos salariés et une photo officielle avec les jeunes du club |
+| Formule | Don | Coût réel après réduction | Remerciements |
+| --- | --- | --- | --- |
+| **Ceinture verte** | 250 € | 100 € | Nom sur le panneau partenaires du dojo et sur cette page, attestation « Partenaire du JCCR » |
+| **Ceinture marron** | 500 € | 200 € | Logo sur le panneau, le roll-up et cette page, invitation à la remise des ceintures |
+| **Ceinture noire** | 1 000 € | 400 € | Logo en grand sur le roll-up et cette page, invitation à la fête du club, attestation |
 
-Les contreparties sont adaptées selon que vous choisissez le mécénat ou le sponsoring.
+Les remerciements restent symboliques, dans la limite admise pour le mécénat. Pour plus de visibilité, demandez-nous un devis de sponsoring.
 
 ## Parlons-en
 
