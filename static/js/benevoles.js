@@ -17,14 +17,13 @@
   if (!root) return;
 
   var FUNCTION_URL = 'https://ajbpzueanpeukozjhkiv.supabase.co/functions/v1/volunteer-signup';
-  // Clé "anon" Supabase : publique par conception (même clé que ag-rsvp.js et
+  // Clé « publishable » Supabase : publique par conception (même clé que ag-rsvp.js et
   // event-register.js ; les données ne sont accessibles qu'à travers la
   // fonction serveur).
-  var SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFqYnB6dWVhbnBldWtvempoa2l2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI4OTQyMTAsImV4cCI6MjA4ODQ3MDIxMH0.1i1nJ3DlHGVPIWKNjD64ZyHj3cxG4o-ikju-sO0T67A';
+  var SUPABASE_PUBLIC_KEY = 'sb_publishable_efac8Xr0Gyfy1J6uFt_X1Q_Z5hB1pe9';
   var HEADERS = {
     'Content-Type': 'application/json',
-    apikey: SUPABASE_ANON_KEY,
-    Authorization: 'Bearer ' + SUPABASE_ANON_KEY,
+    apikey: SUPABASE_PUBLIC_KEY,
   };
   var GENERIC_ERROR = "Une erreur est survenue. Merci de réessayer ou d'écrire à contact@judo-cattenom.fr.";
   var NETWORK_ERROR = 'Connexion impossible. Vérifiez votre connexion Internet et réessayez.';
