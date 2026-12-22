@@ -8,10 +8,10 @@
   if (!form) return;
 
   var AG_FUNCTION_URL = 'https://ajbpzueanpeukozjhkiv.supabase.co/functions/v1/ag-rsvp';
-  // Clé "anon" Supabase : publique par conception (les données ne sont
+  // Clé « publishable » Supabase : publique par conception (les données ne sont
   // accessibles qu'à travers la fonction serveur, qui seule détient la clé
-  // service_role). Même clé déjà publiée dans le dépôt jccr-gestion.
-  var AG_SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFqYnB6dWVhbnBldWtvempoa2l2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI4OTQyMTAsImV4cCI6MjA4ODQ3MDIxMH0.1i1nJ3DlHGVPIWKNjD64ZyHj3cxG4o-ikju-sO0T67A';
+  // secrète). Même clé déjà publiée dans le dépôt jccr-gestion.
+  var AG_SUPABASE_PUBLIC_KEY = 'sb_publishable_efac8Xr0Gyfy1J6uFt_X1Q_Z5hB1pe9';
 
   var nomInput = document.getElementById('ag-nom');
   var emailInput = document.getElementById('ag-email');
@@ -186,8 +186,7 @@
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        apikey: AG_SUPABASE_ANON_KEY,
-        Authorization: 'Bearer ' + AG_SUPABASE_ANON_KEY,
+        apikey: AG_SUPABASE_PUBLIC_KEY,
       },
       body: JSON.stringify(data),
     })
