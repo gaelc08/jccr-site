@@ -1,5 +1,8 @@
 # jccr-site — Changelog
 
+## Non publié
+- Espace membre : carte « Boutique (WordPress) » retirée, ainsi que le lien « WP Admin » du menu et du tiroir mobile (la boutique est désormais dans Gestion).
+
 ## v1.0.0 (2026-07-08)
 Première version paramétrée. Auto-détection test/prod.
 
