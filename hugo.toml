@@ -16,6 +16,10 @@ defaultContentLanguage = 'fr'
   dojo = '3 Rue Saint Exupéry, 57570 Cattenom'
   founded = '1974'
   helloasso = 'https://www.helloasso.com/associations/judo-club-cattenom-rodemack'
+  # Lien public Nextcloud (lecture seule) du dossier « Documents adhérents ».
+  # À créer depuis Nextcloud (Partager → Lien de partage), voir jccr-infra/README.md.
+  # Vide : la page /documents/ annonce que les documents arrivent bientôt.
+  documentsAdherentsUrl = ''
 
 [menu]
   [[menu.main]]
@@ -49,13 +53,21 @@ defaultContentLanguage = 'fr'
     url = '/inscriptions/'
     weight = 7
   [[menu.main]]
+    name = 'Documents'
+    url = '/documents/'
+    weight = 8
+    # Pas de place dans la barre desktop (le bouton Connexion SSO sortirait de
+    # l'écran) : lien dans le menu mobile et le pied de page seulement.
+    [menu.main.params]
+      desktopHidden = true
+  [[menu.main]]
     name = 'Contact'
     url = '/#contact'
-    weight = 8
+    weight = 9
   [[menu.main]]
     name = 'Espace Membre'
     url = '/espace-membre/'
-    weight = 9
+    weight = 10
 
 [markup.goldmark.renderer]
   unsafe = true
