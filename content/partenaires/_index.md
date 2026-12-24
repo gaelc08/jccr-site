@@ -46,10 +46,18 @@ Une prestation de communication sur devis, facturée par le club, avec une visib
 
 Les remerciements restent symboliques, dans la limite admise pour le mécénat. Pour plus de visibilité, demandez-nous un devis de sponsoring.
 
+## Ils soutiennent déjà le club
+
+- **La commune de Cattenom**
+- **La Communauté de Communes de Cattenom et Environs (CCCE)**, qui entretient le dojo et les tatamis
+- **Le Département de la Moselle**
+
+Merci à ces collectivités pour leur soutien.
+
 ## Parlons-en
 
 **Gaël CANTARERO**, Président  
 📧 [contact@judo-cattenom.fr](mailto:contact@judo-cattenom.fr?subject=Devenir%20partenaire%20du%20JCCR)  
-Dojo Communautaire, 3 rue Saint-Exupéry, 57570 Cattenom
+Maison des Arts Martiaux, 3 rue Saint-Exupéry, 57570 Cattenom
 
 Vous pouvez aussi nous écrire via le [formulaire de contact](/contact/).
